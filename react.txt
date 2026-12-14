@@ -1,2 +1,19 @@
 1.react is the JavaScript Library
 2. it also called as framework
+
+npx : it helps to download libraries for temporary bases
+npm: it helps to download libraries for permentat bases
+
+3. when you run reat app in terminal you will get 
+    Local:            http://localhost:3000
+    On Your Network:  http://192.168.1.43:3000
+    this 2 URL's one(Local) for your desktop and another(yout network) for your mobile 
+    You can run both URLs simultaneously on your desktop and mobile phone, provided both devices are connected to the same Wi-Fi network.
+    * One more thing: If you change your React code on your desktop, the changes can also appear on your mobile browser through hot reloading.
+
+4.components in react
+    4.1 function based: which is used within function only.
+    4.2 class based components: which is used through out the class.
+
+5.in react JSX (js + xml[html]) language to write code 
+    where we can use allt tags of html, but before that <> </> you have to use this opening and closing tag, and in btw that , you write a code
